@@ -43,9 +43,11 @@ class LearningViewModel: ObservableObject {
 
         selectedAnswer = answer
         isCorrect = (answer == question.answer)
-        progress.recordAnswer(isCorrect: isCorrect!)
 
-        if isCorrect! {
+        guard let correct = isCorrect else { return }
+        progress.recordAnswer(isCorrect: correct)
+
+        if correct {
             showingCelebration = true
             if progress.shouldLevelUp {
                 progress.levelUp()
