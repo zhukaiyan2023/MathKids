@@ -57,7 +57,7 @@ struct QuestionGenerator {
             return generateSubtractWithin20WithBorrow()
         case .l8:
             return [generateAddWithin10(), generateSubtractWithin10(),
-                    generateAddWithin20WithCarry(), generateSubtractWithin20WithBorrow()].randomElement()!
+                    generateAddWithin20WithCarry(), generateSubtractWithin20WithBorrow()].randomElement() ?? generateAddWithin10()
         }
     }
 
@@ -99,7 +99,10 @@ struct QuestionGenerator {
     // L7: 20以内减法（借十法）, e.g., 15-8, 13-6
     private static func generateSubtractWithin20WithBorrow() -> Question {
         let b = Int.random(in: 6...9)
-        let a = Int.random(in: 10...(b+9))
+        // Generate a where ones digit < b to guarantee borrowing
+        let onesDigit = Int.random(in: 0..<b)  // 0 to b-1, so definitely < b
+        let tensDigit = Int.random(in: 1...9)  // 1-9 for tens place
+        let a = tensDigit * 10 + onesDigit
         return Question(operand1: a, operand2: b, operation: .subtract, answer: a-b, level: .l7)
     }
 }
