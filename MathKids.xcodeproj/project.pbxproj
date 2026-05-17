@@ -1,0 +1,188 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B8B110B985F8ACEE00E292DFE7A4BC33 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EA0106D2EF9EC0F83203FA9FF97E95B /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5EA0106D2EF9EC0F83203FA9FF97E95B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CE2D3D1613DECEE2512E2DB79897A9D0 /* MathKids.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MathKids.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0FC6EECBCA7EC8BAE20AABB4EE5A6261 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CE2D3D1613DECEE2512E2DB79897A9D0 /* MathKids.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		32C33EABF2D1AB02859DCAFF8289132D = {
+			isa = PBXGroup;
+			children = (
+				430AD06748C0181D3C3FD94697576AFF /* Resources */,
+				BA661D21FDAD207E8D910112C71825E3 /* Sources */,
+				0FC6EECBCA7EC8BAE20AABB4EE5A6261 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		430AD06748C0181D3C3FD94697576AFF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5EA0106D2EF9EC0F83203FA9FF97E95B /* Assets.xcassets */,
+			);
+			name = Resources;
+			path = MathKids/Resources;
+			sourceTree = "<group>";
+		};
+		BA661D21FDAD207E8D910112C71825E3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Sources;
+			path = MathKids/Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		18C49AB92152A9F8A4F8CD4EC4357139 /* MathKids */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E83E0912C4033CD9F77093D4C816C392 /* Build configuration list for PBXNativeTarget "MathKids" */;
+			buildPhases = (
+				6482F364CF7D4B2381C408D4ED297B59 /* Sources */,
+				571F163EBE40C3B0EC8A1C950C99109A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MathKids;
+			productName = MathKids;
+			productReference = CE2D3D1613DECEE2512E2DB79897A9D0 /* MathKids.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		770F031BA091304999F4065FCCFAA359 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1000;
+			};
+			buildConfigurationList = F3F5F02603F0915D1CEB2D6D32D7492F /* Build configuration list for PBXProject "MathKids" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 32C33EABF2D1AB02859DCAFF8289132D;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				18C49AB92152A9F8A4F8CD4EC4357139 /* MathKids */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		571F163EBE40C3B0EC8A1C950C99109A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8B110B985F8ACEE00E292DFE7A4BC33 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6482F364CF7D4B2381C408D4ED297B59 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0E7DE33987754E169385DF69F8B23BD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2F2E343A87486AF8A77D0ADC67BFA0BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathkids.app;
+			};
+			name = Debug;
+		};
+		34E612FBEA28B1C8C935D2CC31D00D5E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mathkids.app;
+			};
+			name = Release;
+		};
+		C5A4FEE7D65228C439EB076BB4F13A0B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E83E0912C4033CD9F77093D4C816C392 /* Build configuration list for PBXNativeTarget "MathKids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F2E343A87486AF8A77D0ADC67BFA0BD /* Debug */,
+				34E612FBEA28B1C8C935D2CC31D00D5E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "";
+		};
+		F3F5F02603F0915D1CEB2D6D32D7492F /* Build configuration list for PBXProject "MathKids" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E7DE33987754E169385DF69F8B23BD6 /* Debug */,
+				C5A4FEE7D65228C439EB076BB4F13A0B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 770F031BA091304999F4065FCCFAA359 /* Project object */;
+}
